@@ -1,0 +1,8 @@
+--- Validation Summary ---
+Total issues: 82
+By severity:
+  INFO: 82
+By validator:
+  dandi: 82
+By standard:
+  DANDI-LAYOUT: 82
